@@ -35,8 +35,8 @@ async function request(method, path, body) {
   if (res.status === 204) {
     return null;
   }
-
-  const json = await res.json().catch(() => null);
+const json = await res.json().catch(() => null);
+  
 
   // fetch NON considera un errore le risposte 4xx e 5xx: res.ok è false,
   // ma la promessa si risolve comunque. Il controllo va fatto a mano.
@@ -59,3 +59,4 @@ const api = {
 };
 
 export default api;
+

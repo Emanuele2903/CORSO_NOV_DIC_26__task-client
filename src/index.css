@@ -83,7 +83,11 @@ button:disabled { opacity: 0.6; cursor: default; }
 .link-btn:hover { text-decoration: underline; }
 
 .toolbar { display: flex; gap: 8px; align-items: center; margin-bottom: 18px; }
-.toolbar input { margin-top: 0; }
+.toolbar input { margin-top: 0; width: auto; flex: 0 1 280px; }
+.toolbar { flex-wrap: wrap; }
+.toolbar select { width: auto; margin-top: 0; }
+/* I filtri occupano tutta la larghezza: vanno su una riga a parte. */
+.toolbar .filtri { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
 .list { list-style: none; padding: 0; margin: 0; }
 .list li {
