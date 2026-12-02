@@ -1,4 +1,4 @@
-// Tutte le chiamate all'API partono da qui.
+// Tutte le chiamate all'API partono da qui. caca
 // Usiamo fetch, la funzione già presente nel browser: nessuna libreria da installare.
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
